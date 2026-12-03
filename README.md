@@ -301,6 +301,7 @@ Please take a quick look at the [contribution guidelines](/contributing.md) firs
 * :octocat: [Materio Free MUI React NextJS Typescript Admin Template](https://github.com/themeselection/materio-mui-react-nextjs-admin-template-free) - Most Powerful & Comprehensive Free MUI React NextJS Admin Dashboard Template built for developers. Made With Typecript & JavaScript.
 * :octocat: [Flowbite React](https://github.com/themesberg/flowbite-react) - Open-source component library based on React, TypeScript, and Tailwind CSS
 * :octocat: [react-feedback-surveys](https://github.com/feedback-tools-platform/react-feedback-surveys) - Lightweight, zero-dependency survey widgets for collecting user feedback (NPS, CSAT, CES) in React apps with full TypeScript support
+* :octocat: [Wasp](https://github.com/wasp-lang/wasp) - Open-source full-stack web framework for React, Node.js, TypeScript, and Prisma.
 
 ### Platform Engineering & DevOps
 * :octocat: [CDK8s](https://cdk8s.io/) - Define Kubernetes applications and reusable abstractions using TypeScript
